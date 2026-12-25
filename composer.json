@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": "^8.5",
-        "vlucas/phpdotenv": "^5.6",
+        "vlucas/phpdotenv": "^5.8.1",
         "ext-pdo": "*",
         "ext-intl": "*",
         "ext-zlib": "*",
@@ -21,7 +21,7 @@
         "phpunit/phpunit": "^13.3",
         "squizlabs/php_codesniffer": "^3.0",
         "phpstan/phpstan": "^2.2",
-        "zircote/swagger-php": "^6.6"
+        "zircote/swagger-php": "^6.20.4"
     },
     "autoload": {
         "psr-4": {
